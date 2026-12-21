@@ -24,7 +24,7 @@ Keep the service deterministic and easy to operate. Avoid databases, queues, Red
 
 ## Validation
 
-For bare-metal development, install Go 1.27.4+, libvips 8.14+ development files, pkg-config, a C compiler, Node.js 26 LTS, pnpm 12.21.0, and uv 0.13.8 with Python 3.15.2. `make ci` additionally requires Docker with Buildx. Then use the shared Make targets:
+For bare-metal development, install Go 1.27.4+, libvips 8.14+ development files, pkg-config, a C compiler, Node.js 26 LTS, pnpm 12.30.1, and uv 0.14.0 with Python 3.15.3. `make ci` additionally requires Docker with Buildx. Then use the shared Make targets:
 
 ```bash
 make check

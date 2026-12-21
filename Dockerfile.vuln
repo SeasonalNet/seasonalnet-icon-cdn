@@ -2,8 +2,8 @@ FROM node:26-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed
 
 WORKDIR /build
 
-RUN npm install --global pnpm@12.21.0 \
-    && test "$(pnpm --version)" = "12.21.0"
+RUN npm install --global pnpm@12.30.1 \
+    && test "$(pnpm --version)" = "12.30.1"
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
 COPY tools ./tools
