@@ -8,6 +8,6 @@
     "check-lucide": "node tools/sync-icons.js --check"
   },
   "devDependencies": {
-    "lucide-static": "1.96.0"
+    "lucide-static": "1.97.0"
   }
 }

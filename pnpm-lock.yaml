@@ -186,14 +186,14 @@ importers:
   .:
     devDependencies:
       lucide-static:
-        specifier: 1.96.0
-        version: 1.96.0
+        specifier: 1.97.0
+        version: 1.97.0
 
 packages:
 
-  lucide-static@1.96.0:
-    resolution: {integrity: sha512-xjj8LLed8VFbH0iG45D7SCUkA/kZbGWP0vCwsufIeZE2TaGMJ4b8yKMY6dguauvTaNpliK1ofjAfiIuHY0USzQ==}
+  lucide-static@1.97.0:
+    resolution: {integrity: sha512-7wm+LtQyc8zgtUk8aLjsEizjAj1wEwOjz1wPXkyJulrKFEcWXuvub2DvKUCyAvXqKhMCb/FEA9XST538kpDM7A==}
 
 snapshots:
 
-  lucide-static@1.96.0: {}
+  lucide-static@1.97.0: {}
